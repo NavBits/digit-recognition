@@ -1,0 +1,4 @@
+data/
+__pycache__/
+*_processed.png
+*_experiment.npz
